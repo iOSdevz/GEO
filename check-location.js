@@ -32,7 +32,7 @@ app.post('/check-location', (req, res) => {
     res.json({
         insideRadius,
         distance: Math.round(distance),
-        chatLink: insideRadius ? "https://t.me/ваш_чат" : null
+        chatLink: insideRadius ? "https://t.me/chatcheb" : null
     });
 });
 

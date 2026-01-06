@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Проверка доступа</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; text-align: center; }
+        .success { color: green; }
+        .error { color: red; }
+        #chat-link { display: none; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Проверка вашего региона</h1>
+    <p id="status">Запрос геолокации...</p>
+    <div id="chat-link" class="success">
+        <p>✅ Вы находитесь в Чувашии!</p>
+        <a id="link" href="#" target="_blank" class="button">Вступить в чат</a>
+    </div>
+    <div id="denied" class="error" style="display: none;">
+        <p>🚫 К сожалению, доступ к чату открыт только для жителей Чувашии.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

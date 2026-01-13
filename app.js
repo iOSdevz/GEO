@@ -20,7 +20,7 @@ async function init() {
 
             // 2. Отправляем координаты на ваш бэкенд для проверки
             try {
-                const response = await fetch('ВАШ_БЭКЕНД_API/check-location', {
+                const response = await fetch('https://geo-alpha-nine.vercel.app/check-location', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ lat: userLat, lon: userLon })
